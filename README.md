@@ -36,4 +36,4 @@ Ferramenta voltada a agilizar e padronizar o fluxo de commits no Git.
 ## Contato & Links
 
 * **GitHub:** [github.com/ronikeury](https://github.com/ronikeury)
-* `[Opcional: LinkedIn / Site / E-mail]`
+
